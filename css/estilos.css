@@ -1,4 +1,7 @@
+<<<<<<< HEAD
 
+=======
+>>>>>>> origin/main
 /* ========================================
    CONFIGURACIÓN GENERAL
 ======================================== */
@@ -295,12 +298,20 @@ img {
    BENEFICIOS
 ======================================== */
 
+<<<<<<< HEAD
 
 .beneficios {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 20px;
     padding: 24px 8%;
+=======
+.beneficios {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    padding: 35px 8%;
+>>>>>>> origin/main
     background-color: var(--blanco);
     border-bottom: 1px solid var(--borde);
 }
@@ -308,6 +319,7 @@ img {
 .beneficio {
     display: flex;
     align-items: center;
+<<<<<<< HEAD
     gap: 12px;
 }
 
@@ -319,6 +331,8 @@ img {
 .beneficio {
     display: flex;
     align-items: center;
+=======
+>>>>>>> origin/main
     gap: 15px;
 }
 
@@ -1004,6 +1018,7 @@ img {
     font-size: 18px;
     margin: 20px 0;
 }
+<<<<<<< HEAD
 
 
 /* ==========================================
@@ -1212,3 +1227,5 @@ img {
     margin: 2px 0 0;
     line-height: 1.5;
 }
+=======
+>>>>>>> origin/main
