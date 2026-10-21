@@ -1,0 +1,28 @@
+# Base de datos y datos privados
+*.db
+*.sqlite
+*.sqlite3
+
+# Credenciales y variables de entorno
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Archivos del sistema y editor
+.DS_Store
+Thumbs.db
+# Respaldos y archivos temporales
+*.bak
+*.backup
+*.log
+
+# Configuración local del editor
+.vscode/
